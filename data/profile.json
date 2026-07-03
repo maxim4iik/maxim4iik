@@ -1,0 +1,33 @@
+{
+  "name": "Maksym Trokhymets",
+  "username": "maxim4iik",
+  "location": "Kyiv, Ukraine",
+  "headline": "Business Analyst / PM focused on ERP, HR products, mobile employee services, and practical automation.",
+  "links": {
+    "github": "https://github.com/maxim4iik",
+    "portfolioRepo": "https://github.com/maxim4iik/maksym-trokhymets-portfolio",
+    "gitfut": "https://gitfut.com/maxim4iik?country=UA",
+    "gitfutImage": "https://gitfut.com/maxim4iik.png?country=UA"
+  },
+  "focus": [
+    "ERP and HR/payroll process implementation",
+    "Employee-facing mobile services",
+    "Moodle learning operations and reporting",
+    "iOS, automation, data cleanup, and web tooling"
+  ],
+  "toolbox": [
+    "Business Analysis",
+    "Product Management",
+    "ERP",
+    "BPMN",
+    "SQL",
+    "REST API",
+    "Kafka",
+    "Jira",
+    "Confluence",
+    "Moodle",
+    "Python",
+    "SwiftUI",
+    "JavaScript"
+  ]
+}
