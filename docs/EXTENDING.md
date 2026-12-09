@@ -9,7 +9,7 @@ The root `README.md` should stay readable first. Widgets are useful only when th
 - Add generated sections from `data/profile.json` if the profile grows.
 - Store local image assets in `assets/`.
 - Add GitHub Actions only for real updates, for example refreshing a project list or a weekly public activity summary.
-- Keep dynamic external images limited and reliable. The GitFut card is currently the main live widget.
+- Keep dynamic external images limited and reliable. The live widgets are the GitFut card and the GitHub Wrapped 2026 card under "2026 in Numbers".
 
 ## Guardrails
 

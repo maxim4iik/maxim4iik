@@ -34,7 +34,7 @@ Counted from my contribution calendar on December 9, 2026. Most of my work lives
 - **September** was the busiest month (137 contributions), **Wednesday** the busiest day of the week.
 - **172 active days** so far this year.
 
-The playful version, with cards: [my GitHub Wrapped 2026](https://git-wrapped.com/profiles/maxim4iik).
+[![@maxim4iik's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=maxim4iik&theme=0)](https://git-wrapped.com/2026/maxim4iik)
 
 ## Toolbox
 
