@@ -27,11 +27,9 @@ Kyiv, Ukraine · GitHub: [`@maxim4iik`](https://github.com/maxim4iik)
 
 ## 2026 in Numbers
 
-Counted from my contribution calendar on December 9, 2026. Most of my work lives in private repositories, so this shows activity rather than repository stats.
+Most of my work lives in private repositories, so the card below counts activity rather than repository stats. What it does not show, as of December 9, 2026:
 
-- **542 contributions**: 495 in private repositories, 42 public commits, 3 pull requests, 2 new repositories.
-- **52-day streak**, August 7 – September 27.
-- **September** was the busiest month (137 contributions), **Wednesday** the busiest day of the week.
+- **495 contributions in private repositories**, next to 42 public commits, 3 pull requests and 2 new repositories.
 - **172 active days** so far this year.
 
 [![@maxim4iik's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=maxim4iik&theme=0)](https://git-wrapped.com/2026/maxim4iik)
