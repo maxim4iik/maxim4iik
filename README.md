@@ -25,6 +25,17 @@ Kyiv, Ukraine · GitHub: [`@maxim4iik`](https://github.com/maxim4iik)
 - **MonoLens iOS:** a personal finance tracker with SwiftUI, SwiftData, Monobank data, and AI-assisted categorization.
 - **Portfolio and profile polish:** keeping public GitHub work honest, useful, and recruiter-readable.
 
+## 2026 in Numbers
+
+Counted from my contribution calendar on December 9, 2026. Most of my work lives in private repositories, so this shows activity rather than repository stats.
+
+- **542 contributions**: 495 in private repositories, 42 public commits, 3 pull requests, 2 new repositories.
+- **52-day streak**, August 7 – September 27.
+- **September** was the busiest month (137 contributions), **Wednesday** the busiest day of the week.
+- **172 active days** so far this year.
+
+The playful version, with cards: [my GitHub Wrapped 2026](https://git-wrapped.com/profiles/maxim4iik).
+
 ## Toolbox
 
 `Business Analysis` · `Product Management` · `ERP` · `BPMN` · `SQL` · `REST API` · `Kafka` · `Jira` · `Confluence` · `Moodle` · `Python` · `SwiftUI` · `JavaScript`

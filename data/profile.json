@@ -7,7 +7,8 @@
     "github": "https://github.com/maxim4iik",
     "portfolioRepo": "https://github.com/maxim4iik/maksym-trokhymets-portfolio",
     "gitfut": "https://gitfut.com/maxim4iik?country=UA",
-    "gitfutImage": "https://gitfut.com/maxim4iik.png?country=UA"
+    "gitfutImage": "https://gitfut.com/maxim4iik.png?country=UA",
+    "gitWrapped2026": "https://git-wrapped.com/profiles/maxim4iik"
   },
   "focus": [
     "ERP and HR/payroll process implementation",
@@ -29,5 +30,24 @@
     "Python",
     "SwiftUI",
     "JavaScript"
-  ]
+  ],
+  "year2026": {
+    "countedOn": "2026-12-09",
+    "contributions": 542,
+    "privateContributions": 495,
+    "publicCommits": 42,
+    "pullRequests": 3,
+    "newRepositories": 2,
+    "longestStreak": {
+      "days": 52,
+      "start": "2026-08-07",
+      "end": "2026-09-27"
+    },
+    "busiestMonth": {
+      "month": "2026-09",
+      "contributions": 137
+    },
+    "busiestWeekday": "Wednesday",
+    "activeDays": 172
+  }
 }
